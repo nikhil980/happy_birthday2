@@ -12,9 +12,9 @@ export default function PhotoGallery({ onNext }) {
 
     const photos = [
         { id: 1, src: "/images/21.jpeg" },
-        { id: 1, src: "/images/2.jpg" },
-        { id: 1, src: "/images/4.jpg" },
-        { id: 2, src: "/images/pj.png" },
+        { id: 2, src: "/images/2.jpg" },
+        { id: 3, src: "/images/4.jpg" },
+        { id: 4, src: "/images/pj.png" },
     ]
 
     return (
