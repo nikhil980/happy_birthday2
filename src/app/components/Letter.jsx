@@ -11,7 +11,7 @@ export default function Letter() {
     const [currentText, setCurrentText] = useState("")
     const [showCursor, setShowCursor] = useState(true)
 
-    const letterText = `My Dearest  Shubhangi,
+    const letterText = `My Dearest  Parii!!,
 
 On this very special day, 😂 I’m beyond lucky to call you my friend. No matter where life takes us, I know our bond will always stay strong. Your birthday isn't just a celebration of another year - it's a celebration of all the joy, laughter, and beautiful memories you bring to this world.
 
